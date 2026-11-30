@@ -21,12 +21,12 @@ Project **SankeetShayak** goes beyond static imagery by treating the hand as a m
 
 ## 🧑‍💻 The Team & Roles
 
-* **Monojoy:** Frontend Lead (Client-Side UI, WebSockets & Visualization)
-* **Harsimran:** ML & Backend Architect (FastAPI, Model Training & ONNX Export)
-* **Krishnendu:** DevOps Lead (Dockerization, Cloud Deployment & CI/CD)
-* **Jai Krishna:** Physics Engine Developer (Kinematics, Dynamics & Math via NumPy)
-* **Debonnita:** Vision Pipeline Developer (MediaPipe 3D Landmark Extraction)
-* **Koushik:** Data Engineer & QA (Feature Aggregation, Pytest Unit Testing)
+* **Monojoy Banerjee:** Frontend Lead (Client-Side UI, WebSockets & Visualization)
+* **Harsimran Kaur:** ML & Backend Architect (FastAPI, Model Training & ONNX Export)
+* **Krishnendu Gorain:** DevOps Lead (Dockerization, Cloud Deployment & CI/CD)
+* **Jai Krishna Mishra:** Physics Engine Developer (Kinematics, Dynamics & Math via NumPy)
+* **Debonnita Banerjee:** Vision Pipeline Developer (MediaPipe 3D Landmark Extraction)
+* **Koushik Rajak:** Data Engineer & QA (Feature Aggregation, Pytest Unit Testing)
 
 ## 🚀 Installation & Setup
 
