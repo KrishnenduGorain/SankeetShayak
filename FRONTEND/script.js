@@ -862,6 +862,7 @@
   /* ---------------- HAND LANDMARK PREVIEW ---------------- */
   (function hand() {
     const cv = $('#hand-canvas');
+    if (!cv) return;
     const ctx = cv.getContext('2d');
     const W = cv.width, H = cv.height;
     // Illustrative layout of MediaPipe's 21 landmarks (normalised x, y).
